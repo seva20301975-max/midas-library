@@ -1,0 +1,26 @@
+[
+ {
+  "ISBN": "978-5-0071-8553-0",
+  "URL": "https://seva20301975-max.github.io/midas-library/books/b0004/e0001/",
+  "author": [
+   {
+    "family": "Севастьянов",
+    "given": "Алексей Александрович"
+   }
+  ],
+  "collection-title": "Строй мироздания / Вхождение в новую эпоху",
+  "id": "b0004-e0001",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "language": "ru",
+  "number-of-pages": "276",
+  "publisher": "Издательские решения",
+  "title": "Число, мера и строй мироздания",
+  "type": "book"
+ }
+]

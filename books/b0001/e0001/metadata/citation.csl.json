@@ -1,0 +1,27 @@
+[
+ {
+  "ISBN": "978-5-6056148-2-1",
+  "URL": "https://seva20301975-max.github.io/midas-library/books/b0001/e0001/",
+  "author": [
+   {
+    "family": "Севастьянов",
+    "given": "Алексей Александрович"
+   }
+  ],
+  "collection-title": "Строй мироздания / Вхождение в новую эпоху",
+  "id": "b0001-e0001",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "language": "ru",
+  "number-of-pages": "208",
+  "publisher": "Центр ноосферного здоровья",
+  "publisher-place": "Москва",
+  "title": "Строй человека",
+  "type": "book"
+ }
+]

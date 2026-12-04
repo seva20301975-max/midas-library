@@ -1,0 +1,57 @@
+{
+ "approved_utc": "2026-12-04T05:25:10Z",
+ "artifact_digest": "40012648073aec58d2ac09984df7131db1b5d58f348d49e77f09dca0fec151ef",
+ "artifact_digest_method": "sha256 строк «путь<TAB>sha256(файл)», отсортированных, через перевод строки; без build-info.json",
+ "corpus_version": "80f7bb19b31b6ff5",
+ "editions": [
+  {
+   "edition_id": "e0001",
+   "isbn": "978-5-6056148-2-1",
+   "source_sha256": "516b7cfe36eafd3c395dd4fba9aec45ba854fca94f51762ce8c2d1cf701b1ddd",
+   "text_digest": "b7223796c924659070b3ad0d9946ea0c040919f4dd6f119cae59864c9f2e6f11",
+   "title": "Строй человека",
+   "work_id": "b0001"
+  },
+  {
+   "edition_id": "e0001",
+   "isbn": "978-5-6056148-3-8",
+   "source_sha256": "83004a0647834267c0d279a494ca21f36114c3433724bb6636a4453a54a019d2",
+   "text_digest": "a89a6b924cb0a5df00694235531e58c649dd6ee15d50066d4a869adaca830b1f",
+   "title": "Сознание человека",
+   "work_id": "b0002"
+  },
+  {
+   "edition_id": "e0001",
+   "isbn": "978-5-0071-8553-0",
+   "source_sha256": "d88057cd4a3d71eb9639ec824da3c3d087b24f6232fc638e5e608e30343ef9ca",
+   "text_digest": "97a6c074763e9a1bddcade02adee9112cfe78851491c1b69888b66f64bceae81",
+   "title": "Число, мера и строй мироздания",
+   "work_id": "b0004"
+  },
+  {
+   "edition_id": "e0001",
+   "isbn": "978-5-0071-8848-7",
+   "source_sha256": "66a44959c19f31595095b2fb6cb5fa93934ced803cf3d0eb2b5a58187fabcca8",
+   "text_digest": "48ff03cbd53c10490eeee61b7974503f38986c08f3784838e1f52897ccda920e",
+   "title": "Порог Осознания",
+   "work_id": "b0005"
+  }
+ ],
+ "generator_version": "717c958d7fa3ace0",
+ "key_files": {
+  "author/index.html": "2c80d65ebbe8560339bc301f5d7a5db372000c40bc2cca38ec389bd2e9e19d9d",
+  "catalog.json": "5f27d091029788857a1f9f9528256b4b8f505c5316ccd59fd8c33e931ad77e5a",
+  "index.html": "3e10ed3c3bb1cf4af9705fde1b64fd20f9f5cd905674752ae7875559e0131555",
+  "knowledge.json": "11ca788800dcc0b144884deb4db898ff0e3aafa6de3133cdce3edd837e8b7321",
+  "sitemap.xml": "8acf7105fa7de8a22fa3484359d69c9e01fcab348de4a474869fe62282756c94"
+ },
+ "mode": "release",
+ "publication": {
+  "branch": "gh-pages",
+  "commit": "файл не может содержать хэш собственного коммита: ищите коммит, в сообщении которого есть release_id",
+  "repository": "https://github.com/seva20301975-max/midas-library"
+ },
+ "release_digest": "7c3a5d7587fd5b7d82074b049aed78c2bc0576e2f1b2cd98f81bae5123818356",
+ "release_id": "7c3a5d7587fd",
+ "schema": "midas.build_info.v1"
+}

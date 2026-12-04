@@ -1,0 +1,26 @@
+[
+ {
+  "ISBN": "978-5-0071-8848-7",
+  "URL": "https://seva20301975-max.github.io/midas-library/books/b0005/e0001/",
+  "author": [
+   {
+    "family": "Севастьянов",
+    "given": "Алексей Александрович"
+   }
+  ],
+  "collection-title": "Строй мироздания / Вхождение в новую эпоху",
+  "id": "b0005-e0001",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "language": "ru",
+  "number-of-pages": "178",
+  "publisher": "Издательские решения",
+  "title": "Порог Осознания",
+  "type": "book"
+ }
+]
