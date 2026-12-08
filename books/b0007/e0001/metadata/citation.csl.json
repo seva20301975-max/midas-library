@@ -1,0 +1,27 @@
+[
+ {
+  "DOI": "10.5281/zenodo.24972896",
+  "ISBN": "978-5-0071-9412-9",
+  "URL": "https://seva20301975-max.github.io/midas-library/books/b0007/e0001/",
+  "author": [
+   {
+    "family": "Севастьянов",
+    "given": "Алексей Александрович"
+   }
+  ],
+  "collection-title": "Строй мироздания / Вхождение в новую эпоху",
+  "id": "b0007-e0001",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "language": "ru",
+  "number-of-pages": "370",
+  "publisher": "Издательские решения",
+  "title": "Физика явлений",
+  "type": "book"
+ }
+]

@@ -1,0 +1,673 @@
+{
+ "editions": [
+  {
+   "authors": [
+    "Севастьянов, Алексей Александрович"
+   ],
+   "chapters": [
+    {
+     "first_page": "3",
+     "id": "c01",
+     "title": "Предисловие",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0001/e0001/c01/"
+    },
+    {
+     "first_page": "6",
+     "id": "c02",
+     "title": "Введение",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0001/e0001/c02/"
+    },
+    {
+     "first_page": "11",
+     "id": "c03",
+     "title": "Раздел I. Безмолвное ядро системы",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0001/e0001/c03/"
+    },
+    {
+     "first_page": "34",
+     "id": "c04",
+     "title": "Раздел II. Энергия, ритм и возврат силы",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0001/e0001/c04/"
+    },
+    {
+     "first_page": "54",
+     "id": "c05",
+     "title": "Раздел III. Основание: тыл, быт, устойчивость",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0001/e0001/c05/"
+    },
+    {
+     "first_page": "75",
+     "id": "c06",
+     "title": "Раздел IV. Методология порядка",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0001/e0001/c06/"
+    },
+    {
+     "first_page": "89",
+     "id": "c07",
+     "title": "Раздел V. Архитектура системы",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0001/e0001/c07/"
+    },
+    {
+     "first_page": "100",
+     "id": "c08",
+     "title": "Раздел VI. Инженерия решения",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0001/e0001/c08/"
+    },
+    {
+     "first_page": "113",
+     "id": "c09",
+     "title": "Раздел VII. Производящий контур",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0001/e0001/c09/"
+    },
+    {
+     "first_page": "127",
+     "id": "c10",
+     "title": "Раздел VIII. Человеческий контур",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0001/e0001/c10/"
+    },
+    {
+     "first_page": "141",
+     "id": "c11",
+     "title": "Раздел IX. Лидерство и зрелое управление",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0001/e0001/c11/"
+    },
+    {
+     "first_page": "158",
+     "id": "c12",
+     "title": "Раздел X. Память, знание и передача силы",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0001/e0001/c12/"
+    },
+    {
+     "first_page": "168",
+     "id": "c13",
+     "title": "Раздел XI. Тень, идентичность и освобождение от искажений",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0001/e0001/c13/"
+    },
+    {
+     "first_page": "181",
+     "id": "c14",
+     "title": "Раздел XII. Предназначение, ритм и служение",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0001/e0001/c14/"
+    },
+    {
+     "first_page": "192",
+     "id": "c15",
+     "title": "Раздел XIII. Воля Небес, свой час и правомерная материализация",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0001/e0001/c15/"
+    },
+    {
+     "first_page": "201",
+     "id": "c16",
+     "title": "Заключение",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0001/e0001/c16/"
+    }
+   ],
+   "citation": "Севастьянов, А. А. Строй человека : книга о внутреннем строе, зрелости и предназначении / А. А. Севастьянов. — Москва : Центр ноосферного здоровья, 2026. — 208 с. — ISBN 978-5-6056148-2-1. — DOI 10.5281/zenodo.24817540.",
+   "doi": "10.5281/zenodo.24817540",
+   "edition_id": "e0001",
+   "format_of_source_edition": "print",
+   "isbn": "978-5-6056148-2-1",
+   "publisher": "Центр ноосферного здоровья",
+   "rights_statement": "© Севастьянов А. А., 2026; © Центр ноосферного здоровья, 2026. Все права защищены.",
+   "subtitle": "Книга о внутреннем строе, зрелости и предназначении",
+   "title": "Строй человека",
+   "url": "https://seva20301975-max.github.io/midas-library/books/b0001/e0001/",
+   "work_id": "b0001",
+   "year": "2026"
+  },
+  {
+   "authors": [
+    "Севастьянов, Алексей Александрович"
+   ],
+   "chapters": [
+    {
+     "first_page": "3",
+     "id": "c01",
+     "title": "Предисловие от автора",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0002/e0001/c01/"
+    },
+    {
+     "first_page": "9",
+     "id": "c02",
+     "title": "Раздел I. Порог и природа сознания",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0002/e0001/c02/"
+    },
+    {
+     "first_page": "30",
+     "id": "c03",
+     "title": "Раздел II. Сознание как приёмник и смена режимов восприятия",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0002/e0001/c03/"
+    },
+    {
+     "first_page": "53",
+     "id": "c04",
+     "title": "Раздел III. Индукция изменённого состояния",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0002/e0001/c04/"
+    },
+    {
+     "first_page": "73",
+     "id": "c05",
+     "title": "Раздел IV. Карта состояний сознания",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0002/e0001/c05/"
+    },
+    {
+     "first_page": "92",
+     "id": "c06",
+     "title": "Раздел V. Работа с образом и визуализацией",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0002/e0001/c06/"
+    },
+    {
+     "first_page": "113",
+     "id": "c07",
+     "title": "Раздел VI. Навигация по внутренним и тонким мирам",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0002/e0001/c07/"
+    },
+    {
+     "first_page": "135",
+     "id": "c08",
+     "title": "Раздел VII. Межсознательное взаимодействие",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0002/e0001/c08/"
+    },
+    {
+     "first_page": "154",
+     "id": "c09",
+     "title": "Раздел VIII. Сосуд глубины",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0002/e0001/c09/"
+    },
+    {
+     "first_page": "172",
+     "id": "c10",
+     "title": "Раздел IX. Плод и интеграция",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0002/e0001/c10/"
+    },
+    {
+     "first_page": "189",
+     "id": "c11",
+     "title": "Заключение",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0002/e0001/c11/"
+    },
+    {
+     "first_page": "195",
+     "id": "c12",
+     "title": "Послесловие",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0002/e0001/c12/"
+    }
+   ],
+   "citation": "Севастьянов, А. А. Сознание человека : строй сознания и путь внутреннего различения / А. А. Севастьянов. — Москва : Центр ноосферного здоровья, 2026. — 208 с. — ISBN 978-5-6056148-3-8. — DOI 10.5281/zenodo.24817544.",
+   "doi": "10.5281/zenodo.24817544",
+   "edition_id": "e0001",
+   "format_of_source_edition": "print",
+   "isbn": "978-5-6056148-3-8",
+   "publisher": "Центр ноосферного здоровья",
+   "rights_statement": "© Севастьянов А. А., 2026; © Центр ноосферного здоровья, 2026. Все права защищены.",
+   "subtitle": "Строй сознания и путь внутреннего различения",
+   "title": "Сознание человека",
+   "url": "https://seva20301975-max.github.io/midas-library/books/b0002/e0001/",
+   "work_id": "b0002",
+   "year": "2026"
+  },
+  {
+   "authors": [
+    "Севастьянов, Алексей Александрович"
+   ],
+   "chapters": [
+    {
+     "first_page": "4",
+     "id": "c01",
+     "title": "ПРОЛОГ. ИСТОРИЯ НАЧИНАЕТСЯ ДО СОБЫТИЯ",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0003/e0001/c01/"
+    },
+    {
+     "first_page": "7",
+     "id": "c02",
+     "title": "ЧАСТЬ I. КАК УСТРОЕНО СОБЫТИЕ",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0003/e0001/c02/"
+    },
+    {
+     "first_page": "23",
+     "id": "c03",
+     "title": "ЧАСТЬ II. РОЖДЕНИЕ СОВРЕМЕННОЙ СИСТЕМЫ: 1694–1914",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0003/e0001/c03/"
+    },
+    {
+     "first_page": "41",
+     "id": "c04",
+     "title": "ЧАСТЬ III. МИРОВОЙ КРИЗИС: 1914–1945",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0003/e0001/c04/"
+    },
+    {
+     "first_page": "79",
+     "id": "c05",
+     "title": "ЧАСТЬ IV. МИР ПОСЛЕ КАТАСТРОФЫ: 1945–1991",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0003/e0001/c05/"
+    },
+    {
+     "first_page": "115",
+     "id": "c06",
+     "title": "ЧАСТЬ V. ВООРУЖЁННАЯ ВЗАИМОЗАВИСИМОСТЬ: 1991–2026",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0003/e0001/c06/"
+    },
+    {
+     "first_page": "153",
+     "id": "c07",
+     "title": "ЧАСТЬ VI. ДО СОБЫТИЯ: ПРЕДУПРЕЖДЕНИЕ И КОРРЕКЦИЯ",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0003/e0001/c07/"
+    },
+    {
+     "first_page": "173",
+     "id": "c08",
+     "title": "ЧАСТЬ VII. ОТКРЫТОЕ БУДУЩЕЕ: ВРЕМЯ И ПРОСТРАНСТВО ВЫБОРА",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0003/e0001/c08/"
+    },
+    {
+     "first_page": "183",
+     "id": "c09",
+     "title": "КЛЮЧЕВЫЕ РАЗЛИЧЕНИЯ",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0003/e0001/c09/"
+    },
+    {
+     "first_page": "184",
+     "id": "c10",
+     "title": "СПРАВОЧНАЯ ЧАСТЬ",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0003/e0001/c10/"
+    }
+   ],
+   "citation": "Севастьянов, А. А. Исторические параллели и тенденции современного мира : время выбора и право будущего / А. А. Севастьянов. — [Б. м.] : Издательские решения, 2026. — 206 с. — ISBN 978-5-0071-9354-2. — DOI 10.5281/zenodo.24972890.",
+   "doi": "10.5281/zenodo.24972890",
+   "edition_id": "e0001",
+   "format_of_source_edition": "print",
+   "isbn": "978-5-0071-9354-2",
+   "publisher": "Издательские решения",
+   "rights_statement": "© Алексей Севастьянов, 2026. Все права защищены.",
+   "subtitle": "Время выбора и право будущего",
+   "title": "Исторические параллели и тенденции современного мира",
+   "url": "https://seva20301975-max.github.io/midas-library/books/b0003/e0001/",
+   "work_id": "b0003",
+   "year": "2026"
+  },
+  {
+   "authors": [
+    "Севастьянов, Алексей Александрович"
+   ],
+   "chapters": [
+    {
+     "first_page": "4",
+     "id": "c01",
+     "title": "Предисловие",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0004/e0001/c01/"
+    },
+    {
+     "first_page": "11",
+     "id": "c02",
+     "title": "Раздел I. Вход в тему: число, мера, система",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0004/e0001/c02/"
+    },
+    {
+     "first_page": "51",
+     "id": "c03",
+     "title": "Раздел II. Число, количество, мера и системы счисления",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0004/e0001/c03/"
+    },
+    {
+     "first_page": "79",
+     "id": "c04",
+     "title": "Раздел III. Рациональное, иррациональное и золотая пропорция",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0004/e0001/c04/"
+    },
+    {
+     "first_page": "123",
+     "id": "c05",
+     "title": "Раздел IV. Инварианты, топология и перенос понимания",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0004/e0001/c05/"
+    },
+    {
+     "first_page": "153",
+     "id": "c06",
+     "title": "Раздел V. Классификация, код и носители информации",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0004/e0001/c06/"
+    },
+    {
+     "first_page": "185",
+     "id": "c07",
+     "title": "Раздел VI. Ритмы, циклы и волновая динамика суперсистемы",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0004/e0001/c07/"
+    },
+    {
+     "first_page": "219",
+     "id": "c08",
+     "title": "Раздел VII. Нормированная мера: как увидеть фазу процесса",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0004/e0001/c08/"
+    },
+    {
+     "first_page": "241",
+     "id": "c09",
+     "title": "Раздел VIII. Метод и этика глубинного познания",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0004/e0001/c09/"
+    },
+    {
+     "first_page": "264",
+     "id": "c10",
+     "title": "Послесловие. Напутствие идущему",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0004/e0001/c10/"
+    },
+    {
+     "first_page": "266",
+     "id": "c11",
+     "title": "Приложение. Академические соответствия понятий книги",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0004/e0001/c11/"
+    },
+    {
+     "first_page": "269",
+     "id": "c12",
+     "title": "Источники и основания",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0004/e0001/c12/"
+    }
+   ],
+   "citation": "Севастьянов, А. А. Число, мера и строй мироздания : системы счисления, инварианты, ритмы и метод будущей науки / А. А. Севастьянов. — [Б. м.] : Издательские решения, 2026. — 276 с. — ISBN 978-5-0071-8553-0. — DOI 10.5281/zenodo.24816684.",
+   "doi": "10.5281/zenodo.24816684",
+   "edition_id": "e0001",
+   "format_of_source_edition": "print",
+   "isbn": "978-5-0071-8553-0",
+   "publisher": "Издательские решения",
+   "rights_statement": "© Алексей Севастьянов, 2026. Все права защищены.",
+   "subtitle": "Системы счисления, инварианты, ритмы и метод будущей науки",
+   "title": "Число, мера и строй мироздания",
+   "url": "https://seva20301975-max.github.io/midas-library/books/b0004/e0001/",
+   "work_id": "b0004",
+   "year": "2026"
+  },
+  {
+   "authors": [
+    "Севастьянов, Алексей Александрович"
+   ],
+   "chapters": [
+    {
+     "first_page": "4",
+     "id": "c01",
+     "title": "Предисловие",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0005/e0001/c01/"
+    },
+    {
+     "first_page": "9",
+     "id": "c02",
+     "title": "Раздел I. Человек перед порогом",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0005/e0001/c02/"
+    },
+    {
+     "first_page": "21",
+     "id": "c03",
+     "title": "Раздел II. Сознание входит в связь",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0005/e0001/c03/"
+    },
+    {
+     "first_page": "33",
+     "id": "c04",
+     "title": "Раздел III. Подсознание, образ и символ",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0005/e0001/c04/"
+    },
+    {
+     "first_page": "57",
+     "id": "c05",
+     "title": "Раздел IV. Сон как пространство диагностики и перехода",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0005/e0001/c05/"
+    },
+    {
+     "first_page": "87",
+     "id": "c06",
+     "title": "Раздел V. Интуиция, сигнал и внутреннее знание",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0005/e0001/c06/"
+    },
+    {
+     "first_page": "103",
+     "id": "c07",
+     "title": "Раздел VI. Изменённые состояния и граница безопасности",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0005/e0001/c07/"
+    },
+    {
+     "first_page": "119",
+     "id": "c08",
+     "title": "Раздел VII. Многомерный опыт без смешения уровней",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0005/e0001/c08/"
+    },
+    {
+     "first_page": "131",
+     "id": "c09",
+     "title": "Раздел VIII. Проверка, плод и служение Жизни",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0005/e0001/c09/"
+    },
+    {
+     "first_page": "149",
+     "id": "c10",
+     "title": "Раздел IX. Метод Порога: образ, искусственный интеллект и инженерия познания",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0005/e0001/c10/"
+    },
+    {
+     "first_page": "169",
+     "id": "c11",
+     "title": "Заключение",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0005/e0001/c11/"
+    }
+   ],
+   "citation": "Севастьянов, А. А. Порог Осознания : как исследовать внутренний опыт и сохранять свободу выбора / А. А. Севастьянов. — [Б. м.] : Издательские решения, 2026. — 178 с. — ISBN 978-5-0071-8848-7. — DOI 10.5281/zenodo.24816640.",
+   "doi": "10.5281/zenodo.24816640",
+   "edition_id": "e0001",
+   "format_of_source_edition": "print",
+   "isbn": "978-5-0071-8848-7",
+   "publisher": "Издательские решения",
+   "rights_statement": "© Алексей Севастьянов, 2026. Все права защищены.",
+   "subtitle": "Как исследовать внутренний опыт и сохранять свободу выбора",
+   "title": "Порог Осознания",
+   "url": "https://seva20301975-max.github.io/midas-library/books/b0005/e0001/",
+   "work_id": "b0005",
+   "year": "2026"
+  },
+  {
+   "authors": [
+    "Севастьянов, Алексей Александрович"
+   ],
+   "chapters": [
+    {
+     "first_page": "3",
+     "id": "c01",
+     "title": "Предисловие",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0006/e0001/c01/"
+    },
+    {
+     "first_page": "7",
+     "id": "c02",
+     "title": "Раздел I. Многомерность как дисциплина различения",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0006/e0001/c02/"
+    },
+    {
+     "first_page": "31",
+     "id": "c03",
+     "title": "Раздел II. Среда, граница и условия проявления формы",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0006/e0001/c03/"
+    },
+    {
+     "first_page": "57",
+     "id": "c04",
+     "title": "Раздел III. Волна, ритм, резонанс и согласование",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0006/e0001/c04/"
+    },
+    {
+     "first_page": "89",
+     "id": "c05",
+     "title": "Раздел IV. Поле, связность и организация движения",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0006/e0001/c05/"
+    },
+    {
+     "first_page": "113",
+     "id": "c06",
+     "title": "Раздел V. Свет, тепло, вещество и память режима",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0006/e0001/c06/"
+    },
+    {
+     "first_page": "135",
+     "id": "c07",
+     "title": "Раздел VI. Информация, память среды и носители кода",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0006/e0001/c07/"
+    },
+    {
+     "first_page": "159",
+     "id": "c08",
+     "title": "Раздел VII. Сознание, символ, образ и проектирование возможного",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0006/e0001/c08/"
+    },
+    {
+     "first_page": "191",
+     "id": "c09",
+     "title": "Раздел VIII. Возможные реальности и событийная многомерность",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0006/e0001/c09/"
+    },
+    {
+     "first_page": "227",
+     "id": "c10",
+     "title": "Раздел IX. Инженерия условий проявления: метод многомерного исследования",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0006/e0001/c10/"
+    },
+    {
+     "first_page": "267",
+     "id": "c11",
+     "title": "Раздел X. Исследовательский фронтир: от современной науки к новым вопросам",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0006/e0001/c11/"
+    },
+    {
+     "first_page": "309",
+     "id": "c12",
+     "title": "Заключение",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0006/e0001/c12/"
+    }
+   ],
+   "citation": "Севастьянов, А. А. Многомерность миров : инженерия условий проявления: среды, поля и переходы / А. А. Севастьянов. — [Б. м.] : Издательские решения, 2026. — 326 с. — ISBN 978-5-0071-9146-3. — DOI 10.5281/zenodo.24972894.",
+   "doi": "10.5281/zenodo.24972894",
+   "edition_id": "e0001",
+   "format_of_source_edition": "print",
+   "isbn": "978-5-0071-9146-3",
+   "publisher": "Издательские решения",
+   "rights_statement": "© Алексей Севастьянов, 2026. Все права защищены.",
+   "subtitle": "Инженерия условий проявления: среды, поля и переходы",
+   "title": "Многомерность миров",
+   "url": "https://seva20301975-max.github.io/midas-library/books/b0006/e0001/",
+   "work_id": "b0006",
+   "year": "2026"
+  },
+  {
+   "authors": [
+    "Севастьянов, Алексей Александрович"
+   ],
+   "chapters": [
+    {
+     "first_page": "3",
+     "id": "c01",
+     "title": "ПРЕДИСЛОВИЕ. ВОЙТИ В ИССЛЕДОВАНИЕ",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0007/e0001/c01/"
+    },
+    {
+     "first_page": "7",
+     "id": "c02",
+     "title": "ВХОД В ЯВЛЕНИЕ",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0007/e0001/c02/"
+    },
+    {
+     "first_page": "11",
+     "id": "c03",
+     "title": "Раздел I. ЯВЛЕНИЕ КАК УПРАВЛЯЕМЫЙ ПРОЦЕСС",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0007/e0001/c03/"
+    },
+    {
+     "first_page": "33",
+     "id": "c04",
+     "title": "Раздел II. ЭНЕРГИЯ, ЗАРЯД, АТОМ И СВЯЗЬ",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0007/e0001/c04/"
+    },
+    {
+     "first_page": "73",
+     "id": "c05",
+     "title": "Раздел III. КРИСТАЛЛИЧЕСКИЙ ПОРЯДОК И ФУНКЦИОНАЛЬНЫЙ ДЕФЕКТ",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0007/e0001/c05/"
+    },
+    {
+     "first_page": "93",
+     "id": "c06",
+     "title": "Раздел IV. ГРАНИЦА, ПОВЕРХНОСТЬ И ИНТЕРФЕЙС",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0007/e0001/c06/"
+    },
+    {
+     "first_page": "143",
+     "id": "c07",
+     "title": "Раздел V. ВОЛНА, РЕЗОНАНС И КОЛЛЕКТИВНЫЙ РЕЖИМ",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0007/e0001/c07/"
+    },
+    {
+     "first_page": "169",
+     "id": "c08",
+     "title": "Раздел VI. МАТЕРИАЛ В ДЕЙСТВИИ: ПЕРЕНОС, ПОРЯДОК, ПРОЧНОСТЬ",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0007/e0001/c08/"
+    },
+    {
+     "first_page": "195",
+     "id": "c09",
+     "title": "Раздел VII. СВЕТ И ПРОНИКАЮЩЕЕ ИЗЛУЧЕНИЕ",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0007/e0001/c09/"
+    },
+    {
+     "first_page": "243",
+     "id": "c10",
+     "title": "Раздел VIII. ЯДЕРНЫЕ И ПЛАЗМЕННЫЕ РЕЖИМЫ: ОТ СОБЫТИЯ К КОЛЛЕКТИВНОМУ ПРОЦЕССУ",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0007/e0001/c10/"
+    },
+    {
+     "first_page": "263",
+     "id": "c11",
+     "title": "Раздел IX. ЖИВАЯ СРЕДА: ВОДА, МЕМБРАНЫ, СВЕТ",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0007/e0001/c11/"
+    },
+    {
+     "first_page": "287",
+     "id": "c12",
+     "title": "Раздел X. СИГНАЛ, ИЗМЕРЕНИЕ, ПАМЯТЬ И КОД",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0007/e0001/c12/"
+    },
+    {
+     "first_page": "307",
+     "id": "c13",
+     "title": "Раздел XI. ПОЛЕ И ТЕХНОЛОГИИ УПРАВЛЯЕМЫХ СОСТОЯНИЙ",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0007/e0001/c13/"
+    },
+    {
+     "first_page": "339",
+     "id": "c14",
+     "title": "Раздел XII. СБОРКА ЦЕЛОГО: ПОЛЕ, ЯВЛЕНИЕ, УПРАВЛЯЕМОЕ СОСТОЯНИЕ",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0007/e0001/c14/"
+    },
+    {
+     "first_page": "353",
+     "id": "c15",
+     "title": "ЗАКЛЮЧЕНИЕ",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0007/e0001/c15/"
+    },
+    {
+     "first_page": "357",
+     "id": "c16",
+     "title": "ПОСЛЕСЛОВИЕ. КАПЛЯ ВОДЫ КАК ШКОЛА ФИЗИКИ ЯВЛЕНИЙ",
+     "url": "https://seva20301975-max.github.io/midas-library/books/b0007/e0001/c16/"
+    }
+   ],
+   "citation": "Севастьянов, А. А. Физика явлений : поле, материя и строй проявления. От проявленной материи к полю как путь исследователя. От поля к материи как топология мироздания / А. А. Севастьянов. — [Б. м.] : Издательские решения, 2026. — 370 с. — ISBN 978-5-0071-9412-9. — DOI 10.5281/zenodo.24972896.",
+   "doi": "10.5281/zenodo.24972896",
+   "edition_id": "e0001",
+   "format_of_source_edition": "print",
+   "isbn": "978-5-0071-9412-9",
+   "publisher": "Издательские решения",
+   "rights_statement": "© Алексей Севастьянов, 2026. Все права защищены.",
+   "subtitle": "Поле, материя и строй проявления. От проявленной материи к полю как путь исследователя. От поля к материи как топология мироздания",
+   "title": "Физика явлений",
+   "url": "https://seva20301975-max.github.io/midas-library/books/b0007/e0001/",
+   "work_id": "b0007",
+   "year": "2026"
+  }
+ ],
+ "library": "MIDAS Library",
+ "schema_version": 1
+}

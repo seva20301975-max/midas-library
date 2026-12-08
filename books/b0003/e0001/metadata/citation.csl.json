@@ -1,0 +1,27 @@
+[
+ {
+  "DOI": "10.5281/zenodo.24972890",
+  "ISBN": "978-5-0071-9354-2",
+  "URL": "https://seva20301975-max.github.io/midas-library/books/b0003/e0001/",
+  "author": [
+   {
+    "family": "Севастьянов",
+    "given": "Алексей Александрович"
+   }
+  ],
+  "collection-title": "Строй мироздания / Вхождение в новую эпоху",
+  "id": "b0003-e0001",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "language": "ru",
+  "number-of-pages": "206",
+  "publisher": "Издательские решения",
+  "title": "Исторические параллели и тенденции современного мира",
+  "type": "book"
+ }
+]
